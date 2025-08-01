@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "38292759589",
+    "project_id": "shopme-8ab9f",
+    "storage_bucket": "shopme-8ab9f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38292759589:android:4f71ad05636ec007064bcc",
+        "android_client_info": {
+          "package_name": "com.example.shopme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLZtT3JLBRmQE2Q7MrfN8UtzwxSJss-Hw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
